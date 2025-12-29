@@ -1,0 +1,36 @@
+{
+  "name": "node-csv2json-cli",
+  "version": "2.0.0",
+  "description": "High-performance CSV/Excel to JSON converter with streaming, remote files, CLI and multi-file support",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "bin": {
+    "csv2json": "./bin/cli.js",
+    "file2json": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "test:v2": "node test/test-v2.js"
+  },
+  "keywords": [
+    "csv",
+    "excel",
+    "json",
+    "converter",
+    "streaming",
+    "parser",
+    "cli",
+    "remote",
+    "s3",
+    "http",
+    "multi-file"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
